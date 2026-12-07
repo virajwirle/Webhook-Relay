@@ -1,6 +1,6 @@
 from fastapi import FastAPI
-from schemas import OrderCreatedEvent
-from event_store import record_event
+from app.schemas.event import OrderCreatedEvent
+from app.stores.event_store import record_event
 
 app = FastAPI(title="WebHook-Relay")
 

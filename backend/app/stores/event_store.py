@@ -1,4 +1,4 @@
-from schemas import OrderCreatedEvent
+from app.schemas.event import OrderCreatedEvent
 
 events : dict[str,OrderCreatedEvent] = {}
 
